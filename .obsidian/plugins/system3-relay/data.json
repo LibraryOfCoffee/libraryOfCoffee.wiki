@@ -2,7 +2,20 @@
   "release": {
     "channel": "stable"
   },
-  "sharedFolders": [],
+  "sharedFolders": [
+    {
+      "path": "豆図書",
+      "guid": "1f980263-b5b9-4d98-b7d1-d95dafc51da2",
+      "relay": "5437ae42-2476-4fff-9150-c14581dde6e0",
+      "sync": {
+        "images": true,
+        "audio": true,
+        "videos": true,
+        "pdfs": true,
+        "otherTypes": false
+      }
+    }
+  ],
   "endpoints": {},
   "enableDocumentStatus": false,
   "enableNewLinkFormat": false,
